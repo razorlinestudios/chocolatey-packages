@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>picgenix</id>
-    <version>1.0.1</version>
+    <version>1.0.2</version>
     <packageSourceUrl>https://github.com/razorlinestudios/chocolatey-packages/tree/main/picgenix</packageSourceUrl>
     <owners>razorlinestudios</owners>
     <title>PicGenix</title>
@@ -14,11 +14,11 @@
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <projectSourceUrl>https://razorlinestudios.co.uk</projectSourceUrl>
     <docsUrl>https://razorlinestudios.co.uk/app.php?slug=picgenix</docsUrl>
-    <tags>picgenix ai-art stable-diffusion image-generation offline creative gpu</tags>
-    <summary>Unlimited local AI images with FLUX.2, SDXL, Visual Memory &amp; likeness checks.</summary>
-    <description><![CDATA[Create unlimited AI images on your own PC — with FLUX.2 Klein & SDXL-Lightning, Visual Memory reference reuse, built-in likeness checks, and zero monthly credits.
+    <tags>picgenix ai-art image-generation offline creative gpu</tags>
+    <summary>Unlimited local AI images with Visual Memory &amp; likeness checks.</summary>
+    <description><![CDATA[Create unlimited AI images on your own PC — with Fast & High-Detail modes, Visual Memory reference reuse, built-in likeness checks, and zero monthly credits.
 
-No Monthly Fees or Credit Limits: Stop paying £20+/month for online AI tools. Generate as many images as you like directly on your own Windows PC with no queues or per-image charges. Reuse the Same Person, Product, Place or Brand: Add reference photos to Visual Memory and insert an @token so your characters, products, and brand style stay consistent across new images. Built-In Likeness & Quality Checks: Automatically checks each finished image locally — including face likeness and visual similarity scores against your reference photos. Two Powerful Local AI Models (One-Click Setup): Switch between SDXL-Lightning for super-fast renders and FLUX.2 Klein for top quality (~25-45 seconds on a 12 GB RTX card). No coding — the app downloads and configures everything in one click.
+No Monthly Fees or Credit Limits: Stop paying £20+/month for online AI tools. Generate as many images as you like directly on your own Windows PC with no queues or per-image charges. Reuse the Same Person, Product, Place or Brand: Add reference photos to Visual Memory and insert an @token so your characters, products, and brand style stay consistent across new images. Built-In Likeness & Quality Checks: Automatically checks each finished image locally — including face likeness and visual similarity scores against your reference photos. Two Built-In Local AI Modes (One-Click Setup): Switch between Fast mode for rapid drafts and High-Detail mode for top quality (~25-45 seconds on a 12 GB RTX card). No coding — the app downloads and configures everything in one click.
 
 Licensing: PicGenix is commercial software and requires a paid license key (£19.99 one-time purchase for 1 PC at a time, personal & commercial use included, 1 year of free updates included — keeps working forever after 1 year with optional £9.99/year updates only if wanted, no auto-renewal, online activation and 14-day periodic licence check required; no free trial and no recurring subscription). Purchase at https://razorlinestudios.co.uk/app.php?slug=picgenix.]]></description>
     <releaseNotes>https://razorlinestudios.co.uk/app.php?slug=picgenix</releaseNotes>
