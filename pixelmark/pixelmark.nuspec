@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>pixelmark</id>
-    <version>1.0.1</version>
+    <version>1.0.2</version>
     <packageSourceUrl>https://github.com/razorlinestudios/chocolatey-packages/tree/main/pixelmark</packageSourceUrl>
     <owners>razorlinestudios</owners>
     <title>PixelMark</title>
@@ -14,13 +14,15 @@
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <projectSourceUrl>https://razorlinestudios.co.uk</projectSourceUrl>
     <docsUrl>https://razorlinestudios.co.uk/app.php?slug=pixelmark</docsUrl>
-    <tags>pixelmark watermark photo batch branding copyright pdf privacy</tags>
-    <summary>Batch watermark photos &amp; PDFs locally with AI/crop protection &amp; EXIF scrubbing.</summary>
-    <description><![CDATA[Watermark hundreds of photos and PDFs in seconds on your own PC — with AI/crop removal protection, CSV auto-fill, batch resizing, and one-click GPS/EXIF scrubbing.
+    <tags>pixelmark watermark photo batch branding copyright pdf privacy trial</tags>
+    <summary>Batch watermark photos &amp; PDFs locally with AI/crop protection, EXIF scrubbing, and built-in Free Trial.</summary>
+    <description><![CDATA[Watermark hundreds of photos and PDFs in seconds on your own PC — with AI/crop removal protection, CSV auto-fill, batch resizing, one-click GPS/EXIF scrubbing, and a built-in Free Trial.
+
+Free Trial Included: Download and click Try Free to test every tool on your own photos and PDFs before buying (saved trial outputs include a PixelMark Trial stamp and up to 5 photos per batch; enter a licence key at any time to unlock unlimited clean exports immediately).
 
 Smarter Watermark Protection: Shows you the best spot to place your watermark so people can't easily crop it out or erase it with AI tools — complete with a live Protection Score and a one-click boost. Watermark Whole Folders at Once: Drop in hundreds of photos (including subfolders) and process them all in one go while keeping your exact folder layout intact. Hide Private Info in One Click: Automatically remove hidden GPS locations, camera serial numbers, and hidden preview thumbnails so you never accidentally share your home or client's address. Auto-Fill Names, Dates & Codes: Automatically stamp different text onto each photo (such as client names, product codes, or dates) from a simple spreadsheet (CSV) or the photo's built-in details.
 
-Licensing: PixelMark is commercial software and requires a paid license key (£9.99 one-time purchase for 1 PC at a time, personal & commercial use included, 1 year of free updates included — keeps working forever after 1 year with optional £4.99/year updates only if wanted, no auto-renewal, online activation and 14-day periodic licence check required; no free trial and no recurring subscription). Purchase at https://razorlinestudios.co.uk/app.php?slug=pixelmark.]]></description>
+Licensing: Built-in Free Trial included; unlock the full version with a one-time £9.99 licence key (1 PC at a time, moveable to a new PC any time, personal & commercial use included, 1 year of free updates included — keeps working forever with optional £4.99/year updates only if wanted, no auto-renewal, no subscription). Purchase at https://razorlinestudios.co.uk/app.php?slug=pixelmark.]]></description>
     <releaseNotes>https://razorlinestudios.co.uk/app.php?slug=pixelmark</releaseNotes>
   </metadata>
   <files>
