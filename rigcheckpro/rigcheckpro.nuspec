@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>rigcheckpro</id>
-    <version>2.1.1</version>
+    <version>2.1.3</version>
     <packageSourceUrl>https://github.com/razorlinestudios/chocolatey-packages/tree/main/rigcheckpro</packageSourceUrl>
     <owners>razorlinestudios</owners>
     <title>RigCheck Pro</title>
@@ -20,7 +20,9 @@
 
 Detective Mode & Ask RigCheck: Pick what's wrong (like 'My PC is slow') or type your own question — RigCheck Pro investigates locally and gives you the likely cause in plain English, with a confidence score, real evidence, and clear next steps. Self-Checking Stress & Burn-In Tests: Run 1-minute checks or sustained burn-in tests on the CPU, graphics card, graphics memory (VRAM), and RAM. Every test checks its own results for errors and stops automatically if a part gets too hot. Branded Customer PDF Certificates: Export a clean, one-page diagnostic certificate and full PDF/CSV report featuring your own shop name and logo — ideal for PC repair workshops, system builders, and used-PC buyers or sellers. 0-100 PC Health Score & Before/After Proof: Clear scores for Cooling, Storage, Memory, and Upgrade Readiness, plus a health timeline and Before/After comparisons to prove a repair or upgrade worked.
 
-Licensing: RigCheck Pro is commercial software and requires a paid license key (£9.99 one-time purchase for 1 PC at a time, personal & commercial use included, 1 year of free updates included — keeps working forever after 1 year with optional £4.99/year updates only if wanted, no auto-renewal, online activation and 14-day periodic licence check required; no free trial and no recurring subscription). Purchase at https://razorlinestudios.co.uk/app.php?slug=rigcheckpro.]]></description>
+Licensing: RigCheck Pro is commercial software and requires a paid license key (£9.99 one-time purchase for 1 PC at a time, personal & commercial use included, 1 year of free updates included — keeps working forever after 1 year with optional £4.99/year updates only if wanted, no auto-renewal, online activation and 14-day periodic licence check required; no free trial and no recurring subscription). Purchase at https://razorlinestudios.co.uk/app.php?slug=rigcheckpro.
+
+Now available in 10 languages: English, Spanish, Portuguese (Brazil), French, German, Italian, Hindi, Arabic (with full right-to-left layout), Japanese, and Korean.]]></description>
     <releaseNotes>https://razorlinestudios.co.uk/app.php?slug=rigcheckpro</releaseNotes>
   </metadata>
   <files>
