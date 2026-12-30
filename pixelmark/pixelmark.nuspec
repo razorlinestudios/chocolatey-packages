@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>pixelmark</id>
-    <version>1.0.2</version>
+    <version>1.0.3</version>
     <packageSourceUrl>https://github.com/razorlinestudios/chocolatey-packages/tree/main/pixelmark</packageSourceUrl>
     <owners>razorlinestudios</owners>
     <title>PixelMark</title>
@@ -22,7 +22,9 @@ Free Trial Included: Download and click Try Free to test every tool on your own 
 
 Smarter Watermark Protection: Shows you the best spot to place your watermark so people can't easily crop it out or erase it with AI tools — complete with a live Protection Score and a one-click boost. Watermark Whole Folders at Once: Drop in hundreds of photos (including subfolders) and process them all in one go while keeping your exact folder layout intact. Hide Private Info in One Click: Automatically remove hidden GPS locations, camera serial numbers, and hidden preview thumbnails so you never accidentally share your home or client's address. Auto-Fill Names, Dates & Codes: Automatically stamp different text onto each photo (such as client names, product codes, or dates) from a simple spreadsheet (CSV) or the photo's built-in details.
 
-Licensing: Built-in Free Trial included; unlock the full version with a one-time £9.99 licence key (1 PC at a time, moveable to a new PC any time, personal & commercial use included, 1 year of free updates included — keeps working forever with optional £4.99/year updates only if wanted, no auto-renewal, no subscription). Purchase at https://razorlinestudios.co.uk/app.php?slug=pixelmark.]]></description>
+Licensing: Built-in Free Trial included; unlock the full version with a one-time £9.99 licence key (1 PC at a time, moveable to a new PC any time, personal & commercial use included, 1 year of free updates included — keeps working forever with optional £4.99/year updates only if wanted, no auto-renewal, no subscription). Purchase at https://razorlinestudios.co.uk/app.php?slug=pixelmark.
+
+Now available in 10 languages: English, Spanish, Portuguese (Brazil), French, German, Italian, Hindi, Arabic (with full right-to-left layout), Japanese, and Korean.]]></description>
     <releaseNotes>https://razorlinestudios.co.uk/app.php?slug=pixelmark</releaseNotes>
   </metadata>
   <files>
