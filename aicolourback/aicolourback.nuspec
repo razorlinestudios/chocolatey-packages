@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>aicolourback</id>
-    <version>1.0.2</version>
+    <version>1.2.1</version>
     <packageSourceUrl>https://github.com/razorlinestudios/chocolatey-packages/tree/main/aicolourback</packageSourceUrl>
     <owners>razorlinestudios</owners>
     <title>AI ColourBack</title>
@@ -22,7 +22,9 @@
 Realistic Local AI Colourisation: Powered by the DDColor Large neural AI engine for natural skin tones and lifelike colours — with unlimited photos and zero per-photo fees. 100% Private for Family Archives: Your treasured family photos never leave your computer — no website uploads, no account sign-up, no adverts, and no tracking. Batch Colourise & Restore Whole Albums: Process entire folders of black-and-white photos in one go — either colourising them or running gentle restoration (clean-up, contrast, and sharpening) across the whole list. 5 Adjustable Colour Looks & Strength: Switch between Natural, Documentary, Historically restrained, Cinematic, and Warm nostalgia — and fine-tune the strength slider until your photo looks just right.
 
 
-Licensing: AI ColourBack is commercial software and requires a paid license key (£14.99 one-time purchase for 1 PC at a time, personal & commercial use included, 1 year of free updates included — keeps working forever after 1 year with optional £7.99/year updates only if wanted, no auto-renewal, online activation and 14-day periodic licence check required; no free trial and no recurring subscription). Purchase at https://razorlinestudios.co.uk/app.php?slug=colourback.]]></description>
+Licensing: AI ColourBack is commercial software and requires a paid license key (£14.99 one-time purchase for 1 PC at a time, personal & commercial use included, 1 year of free updates included — keeps working forever after 1 year with optional £7.99/year updates only if wanted, no auto-renewal, online activation and 14-day periodic licence check required; no free trial and no recurring subscription). Purchase at https://razorlinestudios.co.uk/app.php?slug=colourback.
+
+Now available in 10 languages: English, Spanish, Portuguese (Brazil), French, German, Italian, Hindi, Arabic (with full right-to-left layout), Japanese, and Korean.]]></description>
     <releaseNotes>https://razorlinestudios.co.uk/app.php?slug=colourback</releaseNotes>
   </metadata>
   <files>
