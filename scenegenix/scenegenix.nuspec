@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>scenegenix</id>
+    <version>1.2.8</version>
+    <packageSourceUrl>https://github.com/razorlinestudios/chocolatey-packages/tree/main/scenegenix</packageSourceUrl>
+    <owners>razorlinestudios</owners>
+    <title>SceneGenix</title>
+    <authors>Razorline Studios Ltd</authors>
+    <projectUrl>https://razorlinestudios.co.uk/app.php?slug=scenegenix</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/razorlinestudios/chocolatey-packages@main/icons/scenegenix.png</iconUrl>
+    <copyright>Copyright (c) 2026 Razorline Studios Ltd</copyright>
+    <licenseUrl>https://razorlinestudios.co.uk/licence.php</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://razorlinestudios.co.uk</projectSourceUrl>
+    <docsUrl>https://razorlinestudios.co.uk/app.php?slug=scenegenix</docsUrl>
+    <tags>scenegenix music-video visualiser lyric-video offline video-editor razorline</tags>
+    <summary>Offline Windows music video studio with 6 beat-reactive visualisers, timed lyrics, storyboard scenes, and 10 languages.</summary>
+    <description><![CDATA[Turn any song (MP3, WAV, FLAC, M4A, OGG, and more) into a finished MP4 music video 100% offline on Windows 10 and 11 (64-bit) — no cloud uploads, no monthly credits, and no subscription.
+
+Features 6 animated beat-reactive visualisers (Prism, Current, Orbit, Vinyl, Pulse, and Starfield), custom video clips and photos, timed lyrics (LRC/SRT import, Tap-to-sync, manual cues, or optional offline Auto-Captions Pack — text captions only), beat-timed storyboard auto-plan, scene transitions, cover artwork, title cards, corner logos, and 16:9 / 9:16 / 1:1 export up to 4K via built-in LGPL FFmpeg.
+
+Built-in sample demo included. Licensing: £9.99 one-time licence key (1 PC at a time, moveable to a new PC any time, personal and commercial use included, 1 year of free updates included — optional £4.99/year renewal only if wanted, never auto-renews, no subscription). Purchase at https://razorlinestudios.co.uk/app.php?slug=scenegenix.
+
+Now available in 10 languages: English, Spanish, Portuguese (Brazil), French, German, Italian, Hindi, Arabic (with full right-to-left layout), Japanese, and Korean.]]></description>
+    <releaseNotes>https://razorlinestudios.co.uk/app.php?slug=scenegenix</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
